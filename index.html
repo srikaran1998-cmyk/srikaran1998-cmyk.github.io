@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sri Karan Duraisamy — Mechanical Engineer | Technical Sales</title>
+<meta name="description" content="Portfolio of Sri Karan Duraisamy. Mechanical Engineer with MSc Distinction. Product Design, Manufacturing, Technical Sales. London, UK.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@700;800&family=Inter:wght@300;400;500&family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
+
+<script>
+/* ================================================================
+   YOUR PORTFOLIO CONTENT — EDIT EVERYTHING HERE
+   This is the only section you ever need to touch.
+   Do NOT edit anything below the closing script tag unless told to.
+   ================================================================ */
+
+const SITE = {
+
+  /* ------ PERSONAL DETAILS ------ */
+  name:       "Sri Karan Duraisamy",
+  tagline:    "Mechanical Engineer · Technical Sales",
+  location:   "London, UK",
+  email:      "srikaran1998@gmail.com",
+  phone:      "07901 632896",
+  linkedin:   "https://linkedin.com/in/sri-karan-duraisamy-33005b351",
+  github:     "https://github.com/srikaran1998",
+  available:  "Available immediately",
+
+  /* ------ HERO SECTION ------ */
+  heroBio: "MSc Distinction, Kingston University 2025. Two years building products in aluminium extrusion manufacturing. Eighteen months selling security systems and door hardware in Central London. I work where engineering meets commercial.",
+
+  /* ------ PROFILE PHOTO ------ 
+     To add your photo:
+     1. Upload a photo named profile.jpg into an images/ folder in your GitHub repo
+     2. Change profilePhoto below from "" to "images/profile.jpg"
+  ------ */
+  profilePhoto: "",
+  profilePhotoAlt: "Sri Karan Duraisamy",
+
+  /* ------ STATUS BADGES (shown under bio) ------ */
+  badges: [
+    "BEng Mechanical Engineering",
+    "MSc Distinction 2025",
+    "Right to work until Mar 2028",
+    "Full UK Driving Licence",
+    "Open to relocation"
+  ],
+
+  /* ------ STATS (4 boxes in about section) ------ */
+  stats: [
+    { num: "MSc",  label: "Distinction · Kingston 2025" },
+    { num: "2+",   label: "Years Design Engineering" },
+    { num: "18m",  label: "Technical Sales London" },
+    { num: "40+",  label: "BOMs Managed" }
+  ],
+
+  /* ------ ABOUT PARAGRAPHS ------ */
+  about: [
+    "I hold an MSc in Advanced Product Design Engineering and Manufacturing (Distinction) from Kingston University London and a BEng in Mechanical Engineering. Two years as a Design Engineer at PWDS Extrusion in India, taking aluminium door and window systems from concept to volume production within a 6-person team.",
+    "After that I moved to Central London and spent 18 months in technical sales at Barry Bros Security, selling and specifying security systems, CCTV, access control and architectural ironmongery to architects, contractors and specifiers globally.",
+    "Based in London, open to relocation anywhere in the UK, and available to start immediately. Right to work until March 2028."
+  ],
+
+  /* ------ WORK EXPERIENCE ------
+     To add a new role: copy one block from { to }, add a comma after it, paste below
+     To remove a role: delete the block from { to } including the trailing comma
+  ------ */
+  experience: [
+    {
+      title:    "Technical Sales & Installation Support",
+      company:  "Barry Bros Security",
+      location: "Central London, UK",
+      from:     "Oct 2024",
+      to:       "Mar 2026",
+      chips:    ["Technical Sales", "CRM", "Ironmongery", "London"],
+      bullets: [
+        "Sold and supported security systems, CCTV, access control, intruder alarms, architectural ironmongery and door hardware to architects, contractors and global specifiers",
+        "Prepared hardware schedules, door schedules and technical submittals, advising on fire-rated and security door compliance requirements",
+        "Managed customer pipeline, quotations and follow-ups using Monday CRM across an active trade customer base",
+        "Trained 2 new colleagues and ran the shop floor independently during busy periods"
+      ]
+    },
+    {
+      title:    "Design Engineer",
+      company:  "PWDS Extrusion Pvt Ltd",
+      location: "Coimbatore, India",
+      from:     "Jan 2021",
+      to:       "Dec 2023",
+      chips:    ["SolidWorks", "Siemens NX", "DFMA", "GD&T"],
+      bullets: [
+        "Managed 40 to 50 BOM and production drawing packages across 5 to 6 concurrent aluminium product variants within a 6-person design team",
+        "Produced full 3D and 2D CAD in SolidWorks and Siemens NX, including cut lists, CNC programmes and work instructions from concept to volume production",
+        "Applied DFMA, DFMEA and GD&T throughout, resolving manufacturability issues before production release and reducing downstream rework",
+        "Implemented 10 to 15 engineering changes per month with zero impact on delivery schedules"
+      ]
+    },
+    {
+      title:    "Agricultural Equipment Operations Manager",
+      company:  "Self-Employed",
+      location: "India",
+      from:     "Jan 2021",
+      to:       "Aug 2024",
+      chips:    ["B2B", "Mechanical", "Operations"],
+      bullets: [
+        "Ran a B2B heavy plant rental business with full accountability for revenue, client satisfaction and safety compliance",
+        "Carried out reactive and preventative mechanical repairs, fault diagnosis and component replacement to minimise operational downtime",
+        "Managed procurement, inventory, maintenance scheduling and a small team"
+      ]
+    }
+  ],
+
+  /* ------ PROJECTS ------
+     photo: leave as "" for placeholder, or set to "images/yourfile.jpg" once you add the image
+     To add a project: copy one block from { to }, add comma, paste below
+  ------ */
+  projects: [
+    {
+      number:  "01",
+      eyebrow: "Siemens NX · DFMA · VAVE",
+      title:   "Universal Screwdriver — Magnetic Pin Drive Design",
+      desc:    "Designed from scratch in Siemens NX. Magnetic pin-array mechanism for any drive type including security screws. Full production-ready CAD model with BOM and manufacturing documentation. Kingston University ME7741, 2024/25.",
+      photo:   "",
+      photoLabel: "Add your CAD render or NX screenshot",
+      photoHint:  "Export a render from SolidWorks or Siemens NX"
+    },
+    {
+      number:  "02",
+      eyebrow: "FEA · DFMA · MSc Dissertation",
+      title:   "CFRP Pipe Design & FEA Analysis",
+      desc:    "Computational models predicting mechanical behaviour under load. Integrated DFMA and manufacturing parameters into structural design optimisation. MSc Dissertation, Kingston University 2024/25.",
+      photo:   "",
+      photoLabel: "Add your FEA plot or dissertation graphic",
+      photoHint:  "Export a stress plot screenshot from your dissertation"
+    },
+    {
+      number:  "03",
+      eyebrow: "MIG Welding · Materials Testing · HAZ",
+      title:   "Corten Steel MIG Welding Investigation",
+      desc:    "Hands-on MIG welding with structured material testing covering weld strength, HAZ behaviour and joint durability. Technical reports identifying optimal conditions to reduce defects. BEng project, 2019/20.",
+      photo:   "",
+      photoLabel: "Add a weld photo or lab image",
+      photoHint:  "A photo from your lab work or weld test samples"
+    }
+  ],
+
+  /* ------ SKILLS ------
+     To add a skill: add it inside the items array with quotes and a comma
+     To add a category: copy one block from { to }, add comma, paste below
+  ------ */
+  skills: [
+    {
+      category: "CAD & Design Software",
+      items: ["SolidWorks (Advanced)", "Siemens NX (Intermediate)", "AutoCAD", "CATIA", "CNC Programming", "Sheet Metal Design", "FEA Modelling"]
+    },
+    {
+      category: "Engineering Methods",
+      items: ["DFMA", "DFMEA / FMEA", "GD&T", "VAVE", "Tolerance Stack-Up", "BOM Development", "ECN Management", "Work Instructions", "Production Drawings"]
+    },
+    {
+      category: "Quality & Improvement",
+      items: ["Lean Six Sigma Green Belt", "5S", "Continuous Improvement", "Root Cause Analysis", "Process Standardisation", "IOSH Managing Safely", "Heavy Plant Maintenance", "MIG / TIG / ARC Welding"]
+    },
+    {
+      category: "Sales & Commercial",
+      items: ["Technical Sales", "Account Management", "Monday CRM", "Hardware Schedules", "Technical Submittals", "Architectural Ironmongery", "Door Hardware", "Security Systems", "CCTV & Access Control", "B2B Sales"]
+    }
+  ],
+
+  /* ------ CERTIFICATIONS ------
+     status: "done" = teal colour, "wip" = amber colour (in progress)
+  ------ */
+  certs: [
+    { icon: "🎓", name: "MSc Advanced Product Design Eng & Mfg",        status: "done", note: "Distinction · 2025" },
+    { icon: "⚡", name: "Lean Six Sigma Green Belt",                      status: "done", note: "Certified" },
+    { icon: "🛡️", name: "IOSH Managing Safely",                          status: "done", note: "Certified" },
+    { icon: "🖥️", name: "SolidWorks 2024",                               status: "done", note: "Certified" },
+    { icon: "🔑", name: "GAI Foundation — Architectural Ironmongery",     status: "wip",  note: "In Progress" },
+    { icon: "🏗️", name: "Green CSCS Card",                               status: "wip",  note: "In Progress" },
+    { icon: "🏆", name: "Bright Ideas Competition 2025 — Finalist",       status: "done", note: "Kingston University" },
+    { icon: "🥇", name: "Innopreneurship Awards 2020 — Winner",           status: "done", note: "District Level" }
+  ],
+
+  /* ------ MARQUEE SKILLS (scrolling banner) ------ */
+  marqueeItems: [
+    "SolidWorks Advanced", "Lean Six Sigma Green Belt", "DFMA · DFMEA · GD&T",
+    "Technical Sales", "Siemens NX", "IOSH Managing Safely",
+    "Architectural Ironmongery", "BOM Management", "FEA Modelling", "MSc Distinction 2025"
+  ],
+
+  /* ------ CONTACT SECTION MESSAGE ------ */
+  contactMessage: "Engineering or technical sales. Based in London, open to relocation anywhere in the UK. Right to work until March 2028. Available to start immediately."
+
+};
+
+/* ================================================================
+   DO NOT EDIT BELOW THIS LINE
+   ================================================================ */
+</script>
+
+<style>
+[data-theme="light"]{
+  --bg:#F7F6F2;--bg2:#FFFFFF;--card:#FFFFFF;
+  --border:rgba(0,0,0,.09);--border2:rgba(0,0,0,.16);
+  --fg:#111111;--soft:#555555;--softer:#999999;
+  --teal:#0F766E;--teal-lt:#CCFBF1;--teal-dk:#134E4A;
+  --shadow:0 2px 16px rgba(0,0,0,.07);
+  --shadow-h:0 8px 32px rgba(0,0,0,.12);
+}
+[data-theme="dark"]{
+  --bg:#0A0A0A;--bg2:#141414;--card:#141414;
+  --border:rgba(255,255,255,.08);--border2:rgba(255,255,255,.16);
+  --fg:#F0EEE8;--soft:#888888;--softer:#555555;
+  --teal:#2DD4BF;--teal-lt:rgba(45,212,191,.12);--teal-dk:#99F6E4;
+  --shadow:0 2px 16px rgba(0,0,0,.4);
+  --shadow-h:0 8px 32px rgba(0,0,0,.6);
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
+body{background:var(--bg);color:var(--fg);font-family:'Inter',sans-serif;font-size:16px;line-height:1.7;overflow-x:hidden;transition:background .3s,color .3s}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1160px;margin:0 auto;padding:0 32px}
+::-webkit-scrollbar{width:4px}
+::-webkit-scrollbar-track{background:var(--bg)}
+::-webkit-scrollbar-thumb{background:var(--teal);border-radius:2px}
+
+nav{position:fixed;top:20px;left:50%;transform:translateX(-50%);z-index:100;background:var(--bg2);border:1px solid var(--border);border-radius:100px;padding:10px 24px;display:flex;align-items:center;gap:28px;box-shadow:var(--shadow);transition:background .3s,border-color .3s}
+.nav-logo{font-family:'Syne',sans-serif;font-weight:800;font-size:16px;color:var(--teal)}
+.nav-links{display:flex;gap:24px}
+.nav-links a{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--soft);text-transform:uppercase;letter-spacing:.08em;transition:color .2s}
+.nav-links a:hover{color:var(--fg)}
+.theme-btn{width:34px;height:34px;border-radius:50%;border:1px solid var(--border);background:var(--bg);color:var(--soft);cursor:pointer;display:flex;align-items:center;justify-content:center;font-size:15px;transition:border-color .2s,transform .2s;flex-shrink:0}
+.theme-btn:hover{border-color:var(--teal);transform:scale(1.08)}
+@media(max-width:700px){nav{padding:10px 16px;gap:12px}.nav-links{display:none}}
+
+.hero{min-height:100vh;display:flex;align-items:center;padding:120px 32px 80px;position:relative;overflow:hidden}
+.hero-bg-shape{position:absolute;right:-10%;top:-20%;width:60vw;height:60vw;max-width:700px;max-height:700px;border-radius:50%;background:radial-gradient(circle,rgba(15,118,110,.1) 0%,transparent 70%);pointer-events:none}
+[data-theme="dark"] .hero-bg-shape{background:radial-gradient(circle,rgba(45,212,191,.07) 0%,transparent 70%)}
+.hero-inner{max-width:1160px;margin:0 auto;width:100%;position:relative;z-index:2}
+.hero-grid{display:grid;grid-template-columns:1fr 360px;gap:64px;align-items:center}
+.avail-pill{display:inline-flex;align-items:center;gap:8px;background:var(--teal-lt);border:1px solid rgba(15,118,110,.2);padding:7px 16px;border-radius:100px;margin-bottom:28px;transition:background .3s}
+[data-theme="dark"] .avail-pill{border-color:rgba(45,212,191,.2)}
+.avail-dot{width:7px;height:7px;border-radius:50%;background:var(--teal);animation:pulse 2s infinite;flex-shrink:0}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(15,118,110,.4)}50%{box-shadow:0 0 0 7px transparent}}
+.avail-pill span{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--teal);letter-spacing:.08em}
+.hero h1{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(44px,6vw,76px);line-height:1;letter-spacing:-.03em;margin-bottom:22px}
+.hero h1 .teal{color:var(--teal)}
+.hero h1 .sub-line{color:var(--softer);font-size:.62em;font-weight:700;display:block;margin-top:6px}
+.hero-desc{font-size:17px;color:var(--soft);line-height:1.8;max-width:52ch;margin-bottom:32px;font-weight:300}
+.cta-row{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:36px}
+.btn{font-family:'JetBrains Mono',monospace;font-size:12.5px;letter-spacing:.07em;text-transform:uppercase;padding:14px 28px;border-radius:100px;transition:transform .25s cubic-bezier(.34,1.56,.64,1),box-shadow .25s;display:inline-block;cursor:pointer}
+.btn:hover{transform:translateY(-2px)}
+.btn-teal{background:var(--teal);color:#fff;border:none;box-shadow:0 4px 14px rgba(15,118,110,.25)}
+.btn-teal:hover{box-shadow:0 6px 20px rgba(15,118,110,.35)}
+.btn-outline{border:1.5px solid var(--border2);color:var(--soft);background:transparent}
+.btn-outline:hover{border-color:var(--teal);color:var(--teal)}
+.hero-badges{display:flex;flex-wrap:wrap;gap:8px}
+.meta-tag{font-family:'JetBrains Mono',monospace;font-size:11.5px;border:1px solid var(--border);padding:6px 14px;border-radius:4px;color:var(--softer);background:var(--bg2);transition:border-color .2s,color .2s}
+.meta-tag:hover{border-color:var(--teal);color:var(--teal)}
+
+.profile-photo-wrap{position:relative}
+.profile-photo{width:100%;aspect-ratio:3/4;border-radius:16px;overflow:hidden;border:1px solid var(--border);box-shadow:var(--shadow-h);background:var(--card);transition:box-shadow .3s}
+.profile-photo img{width:100%;height:100%;object-fit:cover;display:block}
+.photo-placeholder{width:100%;height:100%;min-height:300px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:12px;background:linear-gradient(135deg,var(--bg) 0%,var(--card) 100%);border:2px dashed rgba(15,118,110,.25)}
+[data-theme="dark"] .photo-placeholder{border-color:rgba(45,212,191,.2)}
+.ph-icon{font-size:34px;opacity:.35}
+.ph-label{font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.12em;color:var(--teal);opacity:.7;text-align:center;padding:0 20px}
+.ph-hint{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--softer);text-align:center;padding:0 20px}
+.profile-bar{position:absolute;bottom:-10px;left:20px;right:20px;height:5px;background:var(--teal);border-radius:100px;opacity:.3}
+@media(max-width:960px){.hero-grid{grid-template-columns:1fr}.profile-photo-wrap{display:none}}
+
+.marquee-wrap{border-top:1px solid var(--border);border-bottom:1px solid var(--border);padding:16px 0;overflow:hidden;background:var(--bg2);transition:background .3s}
+.marquee-track{display:flex;width:max-content;animation:marquee 22s linear infinite}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.m-item{display:flex;align-items:center;gap:14px;padding:0 22px;font-family:'JetBrains Mono',monospace;font-size:12.5px;color:var(--softer);text-transform:uppercase;letter-spacing:.1em;white-space:nowrap}
+.m-dot{width:4px;height:4px;border-radius:50%;background:var(--teal);flex-shrink:0}
+
+section{padding:96px 0;border-top:1px solid var(--border)}
+.sec-eyebrow{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--teal);text-transform:uppercase;letter-spacing:.14em;display:flex;align-items:center;gap:10px;margin-bottom:14px}
+.sec-eyebrow::before{content:"";width:24px;height:1.5px;background:var(--teal)}
+.sec-h{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(28px,4vw,46px);letter-spacing:-.025em;line-height:1.05}
+.sec-h em{font-style:normal;color:var(--teal)}
+
+.about-body{margin-top:56px;display:grid;grid-template-columns:1.2fr 1fr;gap:72px;align-items:start}
+.about-text p{font-size:16px;color:var(--soft);line-height:1.85;margin-bottom:16px;font-weight:300}
+.about-text p strong{color:var(--fg);font-weight:500}
+.stats-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.stat-box{background:var(--card);border:1px solid var(--border);padding:22px 20px;border-radius:12px;box-shadow:var(--shadow);transition:transform .3s,border-color .3s,box-shadow .3s}
+.stat-box:hover{transform:translateY(-4px);border-color:rgba(15,118,110,.3);box-shadow:var(--shadow-h)}
+[data-theme="dark"] .stat-box:hover{border-color:rgba(45,212,191,.2)}
+.stat-num{font-family:'Syne',sans-serif;font-weight:800;font-size:32px;color:var(--teal);line-height:1;margin-bottom:6px}
+.stat-lbl{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--softer);text-transform:uppercase;letter-spacing:.1em}
+@media(max-width:800px){.about-body{grid-template-columns:1fr;gap:40px}}
+
+.exp-section{background:var(--bg2);transition:background .3s}
+.exp-list{margin-top:56px;display:grid;gap:2px}
+.exp-card{background:var(--bg);border:1px solid var(--border);display:grid;grid-template-columns:170px 1fr auto;gap:28px;padding:30px 32px;position:relative;overflow:hidden;transition:background .3s,border-color .3s,box-shadow .3s}
+.exp-card::before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--teal);transform:scaleY(0);transform-origin:bottom;transition:transform .4s cubic-bezier(.4,0,.2,1)}
+.exp-card:hover{background:var(--bg2);border-color:rgba(15,118,110,.25);box-shadow:var(--shadow)}
+[data-theme="dark"] .exp-card:hover{border-color:rgba(45,212,191,.2)}
+.exp-card:hover::before{transform:scaleY(1)}
+.exp-when{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--softer);letter-spacing:.05em;padding-top:3px}
+.exp-body h3{font-family:'Syne',sans-serif;font-weight:700;font-size:19px;letter-spacing:-.01em;margin-bottom:4px}
+.exp-co{font-family:'JetBrains Mono',monospace;font-size:12.5px;color:var(--teal);margin-bottom:12px}
+.exp-body ul{list-style:none}
+.exp-body li{font-size:14px;color:var(--soft);padding:5px 0;border-bottom:1px solid var(--border);display:flex;gap:12px;line-height:1.6}
+.exp-body li:last-child{border-bottom:none}
+.exp-body li::before{content:"→";font-size:11px;color:var(--softer);flex-shrink:0;margin-top:4px}
+.exp-chips{display:flex;flex-direction:column;gap:6px;align-items:flex-end;padding-top:3px}
+.echip{font-family:'JetBrains Mono',monospace;font-size:11px;border:1px solid var(--border);padding:4px 12px;color:var(--softer);border-radius:100px;text-transform:uppercase;letter-spacing:.07em;white-space:nowrap;transition:border-color .2s,color .2s}
+.exp-card:hover .echip{border-color:rgba(15,118,110,.3);color:var(--teal)}
+@media(max-width:860px){.exp-card{grid-template-columns:1fr;gap:12px;padding:22px 20px}.exp-chips{flex-direction:row;flex-wrap:wrap;align-items:flex-start}}
+
+.proj-grid{margin-top:56px;display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.proj-card{background:var(--card);border:1px solid var(--border);border-radius:14px;overflow:hidden;box-shadow:var(--shadow);transition:transform .4s cubic-bezier(.4,0,.2,1),box-shadow .4s,border-color .3s}
+.proj-card:hover{transform:translateY(-7px);box-shadow:var(--shadow-h);border-color:rgba(15,118,110,.25)}
+[data-theme="dark"] .proj-card:hover{border-color:rgba(45,212,191,.2)}
+.proj-card:first-child{grid-column:span 2}
+.proj-img{height:280px;overflow:hidden;position:relative;background:var(--bg)}
+.proj-card:first-child .proj-img{height:360px}
+.proj-img img{width:100%;height:100%;object-fit:cover;display:block}
+.proj-ph{width:100%;height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,var(--bg) 60%,var(--teal-lt) 100%);position:relative;overflow:hidden}
+[data-theme="dark"] .proj-ph{background:linear-gradient(135deg,#0A0A0A 60%,rgba(15,118,110,.1) 100%)}
+.proj-ph::before{content:"";position:absolute;inset:0;background:repeating-linear-gradient(-45deg,transparent,transparent 24px,rgba(15,118,110,.04) 24px,rgba(15,118,110,.04) 25px)}
+[data-theme="dark"] .proj-ph::before{background:repeating-linear-gradient(-45deg,transparent,transparent 24px,rgba(45,212,191,.03) 24px,rgba(45,212,191,.03) 25px)}
+.proj-ph .ph-icon{font-size:28px;opacity:.35;position:relative;z-index:1}
+.proj-ph .ph-label{font-family:'JetBrains Mono',monospace;font-size:11px;text-transform:uppercase;letter-spacing:.1em;color:var(--teal);opacity:.6;position:relative;z-index:1;text-align:center;padding:0 20px}
+.proj-ph .ph-hint{font-family:'JetBrains Mono',monospace;font-size:10px;color:var(--softer);position:relative;z-index:1;text-align:center;padding:0 20px}
+.proj-body{padding:22px 24px 26px}
+.proj-eyebrow{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--teal);text-transform:uppercase;letter-spacing:.1em;margin-bottom:8px;display:block}
+.proj-body h3{font-family:'Syne',sans-serif;font-weight:700;font-size:17px;letter-spacing:-.01em;margin-bottom:8px;line-height:1.3}
+.proj-body p{font-size:13.5px;color:var(--soft);line-height:1.7}
+@media(max-width:760px){.proj-grid{grid-template-columns:1fr}.proj-card:first-child{grid-column:span 1}}
+
+.skills-body{margin-top:56px;display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.skill-card{background:var(--card);border:1px solid var(--border);padding:26px;border-radius:12px;box-shadow:var(--shadow);transition:border-color .3s,transform .3s}
+.skill-card:hover{border-color:rgba(15,118,110,.25);transform:translateY(-3px)}
+[data-theme="dark"] .skill-card:hover{border-color:rgba(45,212,191,.2)}
+.skill-cat{font-family:'JetBrains Mono',monospace;font-size:12px;color:var(--teal);text-transform:uppercase;letter-spacing:.12em;margin-bottom:16px;display:block;border-bottom:1.5px solid var(--teal-lt);padding-bottom:12px}
+[data-theme="dark"] .skill-cat{border-bottom-color:rgba(45,212,191,.15)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{font-size:13px;border:1px solid var(--border);padding:6px 14px;border-radius:100px;color:var(--soft);background:var(--bg);transition:border-color .2s,color .2s,background .2s;cursor:default}
+.chip:hover{border-color:var(--teal);color:var(--teal);background:var(--teal-lt)}
+@media(max-width:700px){.skills-body{grid-template-columns:1fr}}
+
+.certs-section{background:var(--bg2);transition:background .3s}
+.certs-grid{margin-top:56px;display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.cert-card{background:var(--bg);border:1px solid var(--border);padding:20px 16px;border-radius:12px;text-align:center;box-shadow:var(--shadow);transition:transform .3s,border-color .3s,box-shadow .3s}
+.cert-card:hover{transform:translateY(-4px);border-color:rgba(15,118,110,.3);box-shadow:var(--shadow-h)}
+[data-theme="dark"] .cert-card:hover{border-color:rgba(45,212,191,.25)}
+.cert-icon{font-size:22px;margin-bottom:8px}
+.cert-name{font-family:'Syne',sans-serif;font-size:13px;font-weight:700;margin-bottom:4px;line-height:1.3}
+.cert-status{font-family:'JetBrains Mono',monospace;font-size:11px}
+.done{color:var(--teal)}.wip{color:#b45309}
+[data-theme="dark"] .wip{color:#fbbf24}
+@media(max-width:900px){.certs-grid{grid-template-columns:repeat(2,1fr)}}
+
+.contact-inner{display:grid;grid-template-columns:1fr 1fr;gap:72px;align-items:center}
+.contact-left h2{font-family:'Syne',sans-serif;font-weight:800;font-size:clamp(28px,4vw,44px);letter-spacing:-.025em;margin-bottom:14px;line-height:1.1}
+.contact-left h2 em{font-style:normal;color:var(--teal)}
+.contact-left p{font-size:16px;color:var(--soft);line-height:1.8;max-width:44ch}
+.contact-links{display:flex;flex-direction:column;gap:12px}
+.c-link{display:flex;align-items:center;gap:14px;background:var(--card);border:1px solid var(--border);padding:16px 20px;border-radius:12px;box-shadow:var(--shadow);transition:border-color .3s,transform .25s,box-shadow .3s}
+.c-link:hover{border-color:rgba(15,118,110,.35);transform:translateX(6px);box-shadow:var(--shadow-h)}
+[data-theme="dark"] .c-link:hover{border-color:rgba(45,212,191,.25)}
+.c-icon{font-size:18px;width:36px;text-align:center;flex-shrink:0}
+.c-label{font-family:'JetBrains Mono',monospace;font-size:11px;color:var(--softer);text-transform:uppercase;letter-spacing:.1em}
+.c-val{font-family:'Syne',sans-serif;font-size:14px;font-weight:700;margin-top:2px;color:var(--fg)}
+@media(max-width:800px){.contact-inner{grid-template-columns:1fr;gap:40px}}
+
+footer{background:var(--bg2);border-top:1px solid var(--border);padding:22px 32px;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px;transition:background .3s}
+footer span{font-family:'JetBrains Mono',monospace;font-size:11.5px;color:var(--softer)}
+.footer-teal{color:var(--teal)!important}
+
+.reveal{opacity:0;transform:translateY(26px);transition:opacity .75s cubic-bezier(.4,0,.2,1),transform .75s cubic-bezier(.4,0,.2,1)}
+.reveal.vis{opacity:1;transform:none}
+.d1{transition-delay:.1s}.d2{transition-delay:.2s}.d3{transition-delay:.3s}.d4{transition-delay:.4s}
+</style>
+</head>
+<body>
+
+<nav id="nav">
+  <div class="nav-logo" id="nav-logo"></div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#experience">Experience</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <button class="theme-btn" onclick="toggleTheme()" aria-label="Toggle light/dark mode" id="theme-icon">🌙</button>
+</nav>
+
+<div class="hero">
+  <div class="hero-bg-shape"></div>
+  <div class="hero-inner">
+    <div class="hero-grid">
+      <div class="hero-left">
+        <div class="avail-pill reveal"><div class="avail-dot"></div><span id="hero-avail"></span></div>
+        <h1 class="reveal d1" id="hero-name"></h1>
+        <p class="hero-desc reveal d2" id="hero-bio"></p>
+        <div class="cta-row reveal d3">
+          <a class="btn btn-teal" id="hero-email-btn" href="#">Get in touch</a>
+          <a class="btn btn-outline" id="hero-li-btn" href="#" target="_blank" rel="noopener">LinkedIn ↗</a>
+        </div>
+        <div class="hero-badges reveal d4" id="hero-badges"></div>
+      </div>
+      <div class="profile-photo-wrap reveal d2">
+        <div class="profile-photo" id="profile-photo-el"></div>
+        <div class="profile-bar"></div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<div class="marquee-wrap">
+  <div class="marquee-track" id="marquee-track"></div>
+</div>
+
+<section id="about">
+  <div class="wrap">
+    <div class="sec-eyebrow reveal">About me</div>
+    <h2 class="sec-h reveal">Engineer who <em>builds</em> things<br>and <em>sells</em> them.</h2>
+    <div class="about-body">
+      <div class="about-text reveal d1" id="about-text"></div>
+      <div class="stats-grid reveal d2" id="stats-grid"></div>
+    </div>
+  </div>
+</section>
+
+<section id="experience" class="exp-section">
+  <div class="wrap">
+    <div class="sec-eyebrow reveal">Career</div>
+    <h2 class="sec-h reveal">Work <em>experience</em></h2>
+    <div class="exp-list reveal d1" id="exp-list"></div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <div class="sec-eyebrow reveal">Portfolio</div>
+    <h2 class="sec-h reveal">Key <em>projects</em></h2>
+    <div class="proj-grid reveal d1" id="proj-grid"></div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <div class="sec-eyebrow reveal">Capabilities</div>
+    <h2 class="sec-h reveal">Skills &amp; <em>tools</em></h2>
+    <div class="skills-body reveal d1" id="skills-body"></div>
+  </div>
+</section>
+
+<section class="certs-section">
+  <div class="wrap">
+    <div class="sec-eyebrow reveal">Credentials</div>
+    <h2 class="sec-h reveal">Certifications &amp; <em>achievements</em></h2>
+    <div class="certs-grid reveal d1" id="certs-grid"></div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="contact-inner">
+      <div class="contact-left reveal">
+        <div class="sec-eyebrow">Get in touch</div>
+        <h2>Open to roles <em>across the UK.</em></h2>
+        <p id="contact-msg" style="margin-top:14px"></p>
+      </div>
+      <div class="contact-links reveal d2" id="contact-links"></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <span id="footer-left"></span>
+  <span class="footer-teal" id="footer-right"></span>
+</footer>
+
+<script>
+function e(id){return document.getElementById(id)}
+function esc(s){return s.replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;')}
+
+function render(){
+  /* initials for nav logo */
+  const init=SITE.name.split(' ').map(w=>w[0]).join('');
+  e('nav-logo').textContent=init;
+
+  /* hero */
+  const nameParts=SITE.name.split(' ');
+  const last=nameParts.pop();
+  e('hero-name').innerHTML=nameParts.join(' ')+'<br><span class="teal">'+esc(last)+'</span><span class="sub-line">'+esc(SITE.tagline)+'</span>';
+  e('hero-avail').textContent=SITE.available+' · '+SITE.location;
+  e('hero-bio').textContent=SITE.heroBio;
+  e('hero-email-btn').href='mailto:'+SITE.email;
+  e('hero-li-btn').href=SITE.linkedin;
+  e('hero-badges').innerHTML=SITE.badges.map(b=>`<span class="meta-tag">${esc(b)}</span>`).join('');
+
+  /* profile photo */
+  e('profile-photo-el').innerHTML=SITE.profilePhoto
+    ?`<img src="${esc(SITE.profilePhoto)}" alt="${esc(SITE.profilePhotoAlt)}">`
+    :`<div class="photo-placeholder"><div class="ph-icon">📷</div><div class="ph-label">Your profile photo</div><div class="ph-hint">Set profilePhoto in SITE data</div></div>`;
+
+  /* marquee — doubled for seamless loop */
+  const items=SITE.marqueeItems;
+  const doubled=[...items,...items];
+  e('marquee-track').innerHTML=doubled.map(i=>`<div class="m-item"><span class="m-dot"></span>${esc(i)}</div>`).join('');
+
+  /* about */
+  e('about-text').innerHTML=SITE.about.map(p=>`<p>${esc(p)}</p>`).join('');
+  e('stats-grid').innerHTML=SITE.stats.map(s=>`<div class="stat-box"><div class="stat-num">${esc(s.num)}</div><div class="stat-lbl">${esc(s.label)}</div></div>`).join('');
+
+  /* experience */
+  e('exp-list').innerHTML=SITE.experience.map(ex=>`
+    <div class="exp-card">
+      <div class="exp-when">${esc(ex.from)}<br>${esc(ex.to)}</div>
+      <div class="exp-body">
+        <h3>${esc(ex.title)}</h3>
+        <div class="exp-co">${esc(ex.company)} · ${esc(ex.location)}</div>
+        <ul>${ex.bullets.map(b=>`<li>${esc(b)}</li>`).join('')}</ul>
+      </div>
+      <div class="exp-chips">${ex.chips.map(c=>`<span class="echip">${esc(c)}</span>`).join('')}</div>
+    </div>`).join('');
+
+  /* projects */
+  e('proj-grid').innerHTML=SITE.projects.map(p=>`
+    <div class="proj-card">
+      <div class="proj-img">
+        ${p.photo
+          ?`<img src="${esc(p.photo)}" alt="${esc(p.title)}">`
+          :`<div class="proj-ph"><div class="ph-icon">📷</div><div class="ph-label">${esc(p.photoLabel)}</div><div class="ph-hint">${esc(p.photoHint)}</div></div>`}
+      </div>
+      <div class="proj-body">
+        <span class="proj-eyebrow">Project ${esc(p.number)} · ${esc(p.eyebrow)}</span>
+        <h3>${esc(p.title)}</h3>
+        <p>${esc(p.desc)}</p>
+      </div>
+    </div>`).join('');
+
+  /* skills */
+  e('skills-body').innerHTML=SITE.skills.map(s=>`
+    <div class="skill-card">
+      <span class="skill-cat">${esc(s.category)}</span>
+      <div class="chips">${s.items.map(i=>`<span class="chip">${esc(i)}</span>`).join('')}</div>
+    </div>`).join('');
+
+  /* certs */
+  e('certs-grid').innerHTML=SITE.certs.map(c=>`
+    <div class="cert-card">
+      <div class="cert-icon">${c.icon}</div>
+      <div class="cert-name">${esc(c.name)}</div>
+      <div class="cert-status ${c.status}">${esc(c.note)}</div>
+    </div>`).join('');
+
+  /* contact */
+  e('contact-msg').textContent=SITE.contactMessage;
+  const links=[
+    {icon:'📧',label:'Email',val:SITE.email,href:'mailto:'+SITE.email},
+    {icon:'📱',label:'Phone',val:SITE.phone,href:'tel:'+SITE.phone.replace(/\s/g,'')},
+    {icon:'💼',label:'LinkedIn',val:'linkedin.com/in/'+SITE.linkedin.split('/in/')[1],href:SITE.linkedin}
+  ];
+  if(SITE.github)links.push({icon:'👾',label:'GitHub',val:SITE.github.replace('https://',''),href:SITE.github});
+  e('contact-links').innerHTML=links.map(l=>`
+    <a class="c-link" href="${esc(l.href)}"${l.href.startsWith('http')?'target="_blank" rel="noopener"':''}>
+      <div class="c-icon">${l.icon}</div>
+      <div><div class="c-label">${esc(l.label)}</div><div class="c-val">${esc(l.val)}</div></div>
+    </a>`).join('');
+
+  /* footer */
+  e('footer-left').textContent=SITE.name+' · '+SITE.location+' · 2026';
+  e('footer-right').textContent=SITE.tagline+' · Available Immediately';
+}
+
+/* theme */
+function toggleTheme(){
+  const dark=document.documentElement.getAttribute('data-theme')==='dark';
+  document.documentElement.setAttribute('data-theme',dark?'light':'dark');
+  e('theme-icon').textContent=dark?'🌙':'☀️';
+  localStorage.setItem('skd-theme',dark?'light':'dark');
+}
+(function(){
+  const saved=localStorage.getItem('skd-theme');
+  if(saved==='dark'){
+    document.documentElement.setAttribute('data-theme','dark');
+    document.addEventListener('DOMContentLoaded',()=>{const b=e('theme-icon');if(b)b.textContent='☀️'});
+  }
+})();
+
+/* scroll reveal */
+const obs=new IntersectionObserver(entries=>{
+  entries.forEach(el=>{if(el.isIntersecting){el.target.classList.add('vis');obs.unobserve(el.target)}});
+},{threshold:.1});
+
+function initReveal(){
+  document.querySelectorAll('.reveal').forEach(el=>obs.observe(el));
+  document.querySelectorAll('.hero .reveal').forEach((el,i)=>setTimeout(()=>el.classList.add('vis'),i*120+80));
+}
+
+/* smooth scroll */
+document.addEventListener('click',e=>{
+  const a=e.target.closest('a[href^="#"]');
+  if(a){const t=document.querySelector(a.getAttribute('href'));if(t){e.preventDefault();t.scrollIntoView({behavior:'smooth',block:'start'})}}
+});
+
+render();
+initReveal();
+</script>
+</body>
+</html>
